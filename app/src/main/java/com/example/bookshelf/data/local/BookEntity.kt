@@ -12,6 +12,7 @@ data class BookEntity(
     val title: String,
     val author: String,
     val coverUrl: String,
+    val publishedYear: Int? = null,
     val isCompleted: Boolean = false,
     val addedAtMillis: Long = System.currentTimeMillis()
 )
@@ -21,6 +22,7 @@ fun Book.toEntity(): BookEntity {
         id = id,
         title = title,
         author = author,
-        coverUrl = coverUrl
+        coverUrl = coverUrl,
+        publishedYear = publishYear
     )
 }

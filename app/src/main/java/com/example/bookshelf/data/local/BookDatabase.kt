@@ -19,7 +19,7 @@ abstract class BookDatabase : RoomDatabase() {
         private var INSTANCE: BookDatabase? = null
 
         fun getDatabase(context: Context): BookDatabase {
-            return INSTANCE ?: synchronized(this) {
+            return INSTANCE ?: synchronized(this) { // keeping it a singleton so we don't accidentally open 50 databases and brick the emulator.
                 val instance = Room.databaseBuilder(
                     context.applicationContext,
                     BookDatabase::class.java,
