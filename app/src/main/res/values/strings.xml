@@ -1,3 +1,27 @@
 <resources>
     <string name="app_name">BookShelf</string>
+
+    <!-- Navigation & Top Bar -->
+    <string name="tab_book_search">Book Search</string>
+    <string name="tab_my_library">My Library</string>
+    <string name="heading_search_screen">BookShelf Search</string>
+    <string name="heading_library_screen">My Reading List</string>
+
+    <!-- Book Search Screen -->
+    <string name="search_fieldLabel">Search by title or author</string>
+    <string name="search_buttonDesc">Search books</string>
+    <string name="search_idlePrompt">Search for a book title or author above to browse Open Library.</string>
+    <string name="search_emptyResults">No matching books found. Try another title, author or keyword you may remember.</string>
+    <string name="add_to_library">Add to Library</string>
+    <string name="saved_in_library">Saved in Library</string>
+    <string name="retry">Retry</string>
+    <string name="scroll_to_top_desc">Scroll to top</string>
+    <string name="book_cover_desc">Cover image for %s</string>
+    <string name="author_with_year_format">%1$s • %2$d</string>
+
+    <!-- My Library Screen -->
+    <string name="status_reading">Reading</string>
+    <string name="status_completed">Completed</string>
+    <string name="delete_book_desc">Remove %s from library</string>
+    <string name="empty_shelf">Your shelf is empty! Search some stuff up and start saving them to your shelf!.</string>
 </resources>
